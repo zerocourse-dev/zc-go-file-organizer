@@ -1,0 +1,4 @@
+go-test.json
+test-results.json
+/organizer-bin
+*.log
